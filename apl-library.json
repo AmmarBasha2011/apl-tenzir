@@ -1,0 +1,20 @@
+{
+  "name": "tenzir",
+  "package": "tenzir",
+  "version": "1.0.0",
+  "title": "مكتبة tenzir — مكتبة tenzir للغة APL للغة APL",
+  "description": "مكتبة tenzir للغة APL. كلمات عربية للغة APL تلف حزمة tenzir.",
+  "entry": "tenzir_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tenzir"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tenzir"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tenzir"
+}
