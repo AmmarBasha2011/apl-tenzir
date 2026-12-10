@@ -3,7 +3,7 @@
  "package": "tenzir",
  "version": "1.0.0",
  "title": "مكتبة tenzir للغة APL",
- "description": "مكتبة tenzir للغة APL. كلمات عربية للغة APL تلف حزمة tenzir.",
+ "description": "تشغيل Tenzir ومعالجة تدفّقات البيانات بأسماء عربية: الاستعلام والتحويل.",
  "entry": "tenzir_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
